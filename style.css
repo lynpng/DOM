@@ -1,0 +1,77 @@
+#frase{
+    color: palevioletred;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.botao{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(243, 232, 185);
+    display: flex;
+    align-items: center;
+    border: 2px solid rgb(255, 249, 200);
+}
+
+button.luz {
+    background-color: pink;
+}
+
+
+
+#frase1{
+    color: palevioletred;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.botao1{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(243, 232, 185);
+    display: flex;
+    align-items: center;
+    border: 2px solid rgb(255, 249, 200);
+}
+
+button.luz1{
+    background-color: pink;
+}
+
+
+
+#frase2{
+    color: palevioletred;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.botao2{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(243, 232, 185);
+    display: flex;
+    align-items: center;
+    border: 2px solid rgb(255, 249, 200);
+}
+
+button.luz2{
+    background-color: pink;
+}
+
+#frase3{
+    color: palevioletred;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.botao3{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(243, 232, 185);
+    display: flex;
+    align-items: center;
+    border: 2px solid rgb(255, 249, 200);
+}
+
+button.luz3 {
+    background-color: pink;
+}
